@@ -1,7 +1,7 @@
 ---
 title: ShareLinkFx
 date: 2026-11-01
-lastmod: 2026-11-01
+lastmod: 2026-12-01
 author: Hexandcube
 tagline: An android app that automatically modifies shared links to use embed fixer services
 tags: ["Android", "Utility", "Kotlin"]
@@ -31,9 +31,9 @@ images:
     url: https://fs.floofware.net/hexandcube/projects/ShareLinkFx/_meta/phoneScreenshots/phoneScreenshot-6.png
 
 buttons:
-  - title: View project on GitHub
-    icon: fa-brands fa-github
-    url: https://github.com/hexandcube/ShareLinkFx
+  - title: Get on Google Play
+    icon: fa-brands fa-google-play
+    url: https://play.google.com/store/apps/details?id=com.hexandcube.sharelinkfx
     style: primary
 
 links:
@@ -45,6 +45,47 @@ links:
     url: https://github.com/hexandcube/ShareLinkFx/issues
 
 versions:
+    - name: ShareLinkFx v1.0.1
+      versionNumber: 1.0.1
+      type: release
+      date: 2026-12-01
+      notes: |
+          # Added
+
+          - Added support for the `vm.tiktok.com` source domain (mobile app links)
+
+          # Changed
+
+          - Upgraded dependencies 
+
+
+          **Full Changelog**: https://github.com/hexandcube/ShareLinkFx/compare/v1.0.0...v1.0.1
+      links:
+        - name: GitHub
+          icon: fa-brands fa-github
+          url: https://github.com/hexandcube/ShareLinkFx/releases/tag/v1.0.1
+      files:
+        - fileName: com.hexandcube.sharelinkfx_v1.0.1.apk
+          description: Android App Package (APK)
+          fileSize: 55.6 MB
+          icon: fa-brands fa-android
+          hash: b7986fdfd293ebf835a2f0737a5ba2b6ca66ec7fe971c2ee5f56b416b2557509
+          download:
+            - name: GitHub
+              url: https://github.com/hexandcube/ShareLinkFx/releases/download/v1.0.1/com.hexandcube.sharelinkfx_v1.0.1.apk
+            - name: Floofware FS
+              url: https://fs.floofware.net/hexandcube/projects/ShareLinkFx/v1.0.1/com.hexandcube.sharelinkfx_v1.0.1.apk
+        - fileName: com.hexandcube.sharelinkfx_v1.0.1.aab
+          description: Android App Bundle (AAB)
+          fileSize: 16.6 MB
+          icon: fa-brands fa-android
+          hash: 4f317ca8bd85dfc6e79dc791889c19f104d2255fbdb6145ee42989fb592c3e9d
+          download:
+            - name: GitHub
+              url: https://github.com/hexandcube/ShareLinkFx/releases/download/v1.0.1/com.hexandcube.sharelinkfx_v1.0.1.aab
+            - name: Floofware FS
+              url: https://fs.floofware.net/hexandcube/projects/ShareLinkFx/v1.0.1/com.hexandcube.sharelinkfx_v1.0.1.aab
+
     - name: ShareLinkFx v1.0.0
       versionNumber: 1.0.0
       type: release
