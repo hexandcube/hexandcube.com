@@ -26,6 +26,6 @@ hero:
     Welcome to the fox den, my little corner of the internet.
   actionLink:
     text: "More about me"
-    url: "/about"
+    url: "/profile"
   
 ---

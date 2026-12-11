@@ -37,9 +37,9 @@ enableEmoji = true
     weight = -1
 
   [[menu.header]]
-    identifier = "about"
-    name = "About"
-    url = "/about/"
+    identifier = "profile"
+    name = "Profile"
+    url = "/profile/"
     weight = 1
     params.rel = "me"
 

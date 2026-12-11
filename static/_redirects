@@ -76,6 +76,7 @@
 /photos/* /gallery/photography/:splat 301
 /files/* /projects/:splat 301
 /pgp /about 301
+/about /profile 301
 
 # 404 fallback
 /* /error/404 404

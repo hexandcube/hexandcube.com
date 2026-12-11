@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "Profile"
 description: "A little bit about who I am and what I do"
 displayName: "Mallow"
 handle: "hexandcube"
