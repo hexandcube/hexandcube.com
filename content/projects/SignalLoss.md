@@ -2,7 +2,7 @@
 title: SignalLoss
 date: 2025-12-15
 author: Hexandcube
-lastmod: 2026-12-09
+lastmod: 2026-12-23
 tagline: Get notified when your server connection is interrupted
 tags: ["Fabric", "Client-side", "Utility", "Java", "Minecraft: Java Edition"]
 projectType: mc-mod
@@ -36,6 +36,49 @@ links:
     url: https://github.com/hexandcube/signalloss/issues
 
 versions:
+    - name: SignalLoss v1.3.0+26.4.1
+      versionNumber: 1.3.0+26.4.1
+      type: release
+      date: 2026-12-23
+      notes: |
+        ## What's Changed
+        - Updated to Minecraft 26.4.1
+
+        This build supports Minecraft versions >=26.4 <=26.4.1
+
+        **Full Changelog**: https://github.com/hexandcube/SignalLoss/compare/v1.3.0+26.4...v1.3.0+26.4.1
+      links:
+        - name: GitHub
+          icon: fa-brands fa-github
+          url: https://github.com/hexandcube/SignalLoss/releases/tag/v1.3.0%2B26.4.1
+        - name: Modrinth
+          icon: fa-regular fa-cube
+          url: https://modrinth.com/mod/signalloss/version/1.3.0+26.4.1
+      files:
+        - fileName: SignalLoss-1.3.0+26.4.1.jar
+          description: FabricMC Modification JAR
+          fileSize: 214 KiB
+          icon: fa-brands fa-java
+          hash: f85dfd925658457a1b3df4b51802aa0600db798a889707baa4f8be7f88b68f89
+          download:
+            - name: GitHub
+              url: https://github.com/hexandcube/SignalLoss/releases/download/v1.3.0%2B26.4.1/SignalLoss-1.3.0+26.4.1.jar
+            - name: Modrinth
+              url: https://cdn.modrinth.com/data/L3l9tG1q/versions/6L9xtOLb/SignalLoss-1.3.0%2B26.4.1.jar
+            - name: Floofware FS
+              url: https://fs.floofware.net/hexandcube/projects/SignalLoss/MC-26.4/SignalLoss-1.3.0%2B26.4.1.jar
+        - fileName: SignalLoss-1.3.0+26.4.1-sources.jar
+          description: Sources JAR
+          fileSize: 206 KiB
+          icon: fa-brands fa-java
+          hash: 4e88b9898b05dd7e6b3e086aa9dd7db9770b16d4fce4b5dc92040416a5e794fb
+          download:
+            - name: GitHub
+              url: https://github.com/hexandcube/SignalLoss/releases/download/v1.3.0%2B26.4.1/SignalLoss-1.3.0+26.4.1-sources.jar
+            - name: Modrinth
+              url: https://cdn.modrinth.com/data/L3l9tG1q/versions/6L9xtOLb/SignalLoss-1.3.0%2B26.4.1-sources.jar
+            - name: Floofware FS
+              url: https://fs.floofware.net/hexandcube/projects/SignalLoss/MC-26.4/SignalLoss-1.3.0%2B26.4.1-sources.jar
     - name: SignalLoss v1.3.0+26.4
       versionNumber: 1.3.0+26.4
       type: release
@@ -74,7 +117,7 @@ versions:
             - name: GitHub
               url: https://github.com/hexandcube/SignalLoss/releases/download/v1.3.0%2B26.4/SignalLoss-1.3.0+26.4-sources.jar
             - name: Modrinth
-              url: https://cdn.modrinth.com/data/L3l9tG1q/versions/sf3BuBJt/SignalLoss-1.3.0%2B26.4-sources.jar?mr_download_reason=standalone
+              url: https://cdn.modrinth.com/data/L3l9tG1q/versions/sf3BuBJt/SignalLoss-1.3.0%2B26.4-sources.jar
             - name: Floofware FS
               url: https://fs.floofware.net/hexandcube/projects/SignalLoss/MC-26.4/SignalLoss-1.3.0%2B26.4-sources.jar
     - name: SignalLoss v1.3.0+26.3
